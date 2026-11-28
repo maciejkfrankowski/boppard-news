@@ -117,6 +117,46 @@
   }
  },
  {
+  "id": "da762d3cbbbabdfa",
+  "source": "tv-bad-salzig",
+  "source_name": "TV Bad Salzig",
+  "category": "sport",
+  "title": "Sebamed-Volleys mit dem vierten Sieg in Folge",
+  "lead": "Bei den Volleyballern vom TV Sebamed Bad Salzig läuft die Oberliga-Saison weiterhin erfolgreich. Im Spiel gegen die SVK Blieskastel-Zweibrücken folgt der nächste deutliche Sieg. Aus den letzten vier Spielen nahm die…",
+  "url": "https://www.tv-bad-salzig.de/sebamed-volleys-mit-dem-vierten-sieg-in-folge/",
+  "published": "2026-11-28",
+  "fetched_at": "2026-11-28T22:27:54+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "sport",
+   "picks": [
+    "sport-5",
+    "sport-1",
+    "sport-3"
+   ]
+  }
+ },
+ {
+  "id": "944156363d0ee7ed",
+  "source": "tv-bad-salzig",
+  "source_name": "TV Bad Salzig",
+  "category": "sport",
+  "title": "TV-Wanderer suchen den Nikolaus",
+  "lead": "Der TV Bad Salzig lädt seine Wanderfreunde zur traditionellen Adventswanderung ein. Treffpunkt ist am Sonntag, 06. Dezember 2026, 11.00 Uhr, am Bahnhof. Die Teilnehmer machen sich auf den Weg durch die heimischen…",
+  "url": "https://www.tv-bad-salzig.de/tv-wanderer-suchen-den-nikolaus/",
+  "published": "2026-11-28",
+  "fetched_at": "2026-11-28T22:27:54+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "general",
+   "picks": [
+    "general-2",
+    "general-5",
+    "general-4"
+   ]
+  }
+ },
+ {
   "id": "61898a53d719affd",
   "source": "kreis",
   "source_name": "Kreisverwaltung Rhein-Hunsrück",

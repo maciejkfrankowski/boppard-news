@@ -1,5 +1,24 @@
 [
  {
+  "id": "9a024f64f806692f",
+  "source": "kreis",
+  "source_name": "Kreisverwaltung Rhein-Hunsrück",
+  "category": "kreis",
+  "title": "11/30/2026 Öffnungszeiten der Kreisverwaltung Rhein-Hunsrück-Kreis rund um Weihnachten und den Jahreswechsel",
+  "lead": "11/30/2026 Die Kreisverwaltung und alle Außenstellen schließen am Mittwoch,, sowie am Mittwoch, 30. Dezember 2026 jeweils ab 14 Uhr.",
+  "url": "https://www.kv-rhk.de/aktuelles/veroeffentlichungen/mitteilungen/oeffnungszeiten-der-kreisverwaltung-rhein-hunsrueck-kreis-rund-um-weihnachten-und-den-jahreswechsel/",
+  "published": "2026-12-23",
+  "fetched_at": "2026-11-30T15:22:34+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "notice",
+   "picks": [
+    "notice-5",
+    "notice-3"
+   ]
+  }
+ },
+ {
   "id": "181eda5657921421",
   "source": "kreis",
   "source_name": "Kreisverwaltung Rhein-Hunsrück",
@@ -64,7 +83,7 @@
   "source": "kreis",
   "source_name": "Kreisverwaltung Rhein-Hunsrück",
   "category": "kreis",
-  "title": "11/18/2026 Sprechstunde-Plaudercafé mit der Gemeindeschwesterplus im Café Friends in Simmern am",
+  "title": "Sprechstunde-Plaudercafé mit der Gemeindeschwesterplus im Café Friends in Simmern am",
   "lead": "",
   "url": "https://www.kv-rhk.de/aktuelles/veroeffentlichungen/mitteilungen/sprechstunde-plaudercafe-mit-der-gemeindeschwesterplus-im-cafe-friends-in-simmern-am-2-dezember-2026/",
   "published": "2026-12-02",
@@ -74,6 +93,25 @@
    "topic": "health",
    "picks": [
     "health-3",
+    "health-1"
+   ]
+  }
+ },
+ {
+  "id": "5351bdf272491da6",
+  "source": "kreis",
+  "source_name": "Kreisverwaltung Rhein-Hunsrück",
+  "category": "kreis",
+  "title": "11/30/2026 Wöchentlicher Sprechtag zur Lebensmittelbelehrung ab Dezember",
+  "lead": "11/30/2026 Ab dem bietet das Gesundheitsamt der Kreisverwaltung jeden Mittwoch einen Sprechtag zur Lebensmittelbelehrung an. Bürgerinnen und Bürger haben damit die Möglichkeit, sich persönlich vor Ort beraten zu lassen…",
+  "url": "https://www.kv-rhk.de/aktuelles/veroeffentlichungen/mitteilungen/woechentlicher-sprechtag-zur-lebensmittelbelehrung-ab-dezember/",
+  "published": "2026-12-01",
+  "fetched_at": "2026-11-30T15:22:34+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "health",
+   "picks": [
+    "health-2",
     "health-1"
    ]
   }
@@ -108,6 +146,84 @@
   "published": "2026-12-01",
   "fetched_at": "2026-11-15T18:39:36+00:00",
   "event_date": "",
+  "photo_ai": {
+   "topic": "notice",
+   "picks": [
+    "notice-5",
+    "notice-3"
+   ]
+  }
+ },
+ {
+  "id": "8ea692edd876a38b",
+  "source": "buga29",
+  "source_name": "BUGA 2029",
+  "category": "region",
+  "title": "BUGA-Freunde 2029 wählen neuen Vorstand",
+  "lead": "Mit Manfred Grieshaber als erstem Vorsitzenden und Rita Lanius-Heck als zweiter Vorsitzender erhält der Verein eine neue Führungsspitze. The post BUGA-Freunde 2029 wählen neuen Vorstand first appeared on BUGA29.",
+  "url": "https://www.buga29.de/buga-freunde-2029-waehlen-neuen-vorstand/",
+  "published": "2026-11-30",
+  "fetched_at": "2026-11-30T15:22:55+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "council",
+   "picks": [
+    "council-4",
+    "council-5"
+   ]
+  }
+ },
+ {
+  "id": "3a40cb6cee0637bc",
+  "source": "wasser",
+  "source_name": "RheinHunsrück Wasser",
+  "category": "kreis",
+  "title": "Auftrag zur Erneuerung der Trinkwasserleitung „Am Werlauer Hang“ in St. Goar vergeben",
+  "lead": "Auch wir können nicht alles allein! Zur effizienten und effektiven Aufgabenerfüllung müssen wir beständig Lieferungen und Leistungen bei externen Partnern beschaffen. Partner müssen dabei sorgfältig ausgewählt und die…",
+  "url": "https://rhwasser.de/vergabeverfahren-abgeschlossen/auftrag-zur-erneuerung-der-trinkwasserleitung-am-werlauer-hang-in-st-goar-vergeben/",
+  "published": "2026-11-30",
+  "fetched_at": "2026-11-30T15:22:39+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "water",
+   "picks": [
+    "water-3",
+    "water-2"
+   ]
+  }
+ },
+ {
+  "id": "c80497788ade4d95",
+  "source": "stadt",
+  "source_name": "Stadt Boppard",
+  "category": "stadt",
+  "title": "Seniorenbeirat der Stadt Boppard: Präventionstheater trifft sich erstmals",
+  "lead": "Mit einem neuen Projekt möchte der Seniorenbeirat der Stadt Boppard ältere Menschen für Betrugsmaschen sensibilisieren und ihnen Tipps zum Schutz vor Kriminalität vermitteln.",
+  "url": "https://www.boppard.de/aktuelles/seniorenbeirat-der-stadt-boppard-praeventionstheater-trifft-sich-erstmals/",
+  "published": "2026-11-30",
+  "fetched_at": "2026-11-30T15:22:30+00:00",
+  "event_date": "",
+  "image": "https://www.boppard.de/aktuelles/seniorenbeirat-der-stadt-boppard-praeventionstheater-trifft-sich-erstmals/istock-vladans-1302480904.jpg?cid=1287.9lzj&resize=b83768%3a1024x768c",
+  "photo_ai": {
+   "topic": "police",
+   "picks": [
+    "police-5",
+    "police-4"
+   ]
+  }
+ },
+ {
+  "id": "0929cb5a195ddebc",
+  "source": "stadt",
+  "source_name": "Stadt Boppard",
+  "category": "stadt",
+  "title": "Stadtverwaltung Boppard am 9. Dezember 2026 ab 14.30 Uhr geschlossen",
+  "lead": "Geschlossen",
+  "url": "https://www.boppard.de/aktuelles/stadtverwaltung-boppard-am-9-dezember-2026-ab-14-30-uhr-geschlossen/",
+  "published": "2026-11-30",
+  "fetched_at": "2026-11-30T15:22:30+00:00",
+  "event_date": "",
+  "image": "https://www.boppard.de/aktuelles/stadtverwaltung-boppard-am-9-dezember-2026-ab-14-30-uhr-geschlossen/geschlossen-istock-axel-bueckert-1215291152.jpg?cid=10x7.9lzd&resize=dc78b9%3a1024x768c",
   "photo_ai": {
    "topic": "notice",
    "picks": [
@@ -3752,6 +3868,25 @@
   "photo_ai": {
    "topic": "notice",
    "picks": [
+    "notice-6"
+   ]
+  }
+ },
+ {
+  "id": "b200060267c96ce6",
+  "source": "jobcenter",
+  "source_name": "Jobcenter Rhein-Hunsrück",
+  "category": "wirtschaft",
+  "title": "Aktuelle Arbeits- und Ausbildungsstellen – Dezember 2026",
+  "lead": "Unter Aktuelle Arbeits- und Ausbildungsstellen ist vielleicht das passende Angebot für Sie dabei.",
+  "url": "https://jobcenter-rhein-hunsrueck.de/aktuelle-arbeits-und-ausbildungsstellen-dezember2026/?utm_source=rss&utm_medium=rss&utm_campaign=aktuelle-arbeits-und-ausbildungsstellen-dezember2026",
+  "published": "2024-01-25",
+  "fetched_at": "2026-11-30T15:22:53+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "notice",
+   "picks": [
+    "notice-4",
     "notice-6"
    ]
   }

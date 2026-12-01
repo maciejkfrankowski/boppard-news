@@ -121,7 +121,7 @@
   "source": "kreis",
   "source_name": "Kreisverwaltung Rhein-Hunsrück",
   "category": "kreis",
-  "title": "11/18/2026 Sprechstunde und Bewegungsgymnastik mit der Gemeindeschwesterplus im Café Global Oberwesel am",
+  "title": "Sprechstunde und Bewegungsgymnastik mit der Gemeindeschwesterplus im Café Global Oberwesel am",
   "lead": "",
   "url": "https://www.kv-rhk.de/aktuelles/veroeffentlichungen/mitteilungen/sprechstunde-und-bewegungsgymnastik-mit-der-gemeindeschwesterplus-im-cafe-global-oberwesel-am-1-dezember-2026/",
   "published": "2026-12-01",
@@ -1181,6 +1181,25 @@
    "picks": [
     "general-6",
     "general-2"
+   ]
+  }
+ },
+ {
+  "id": "5f9416d3c4002c7b",
+  "source": "welterbe",
+  "source_name": "Welterbe Oberes Mittelrheintal",
+  "category": "region",
+  "title": "Hochschulmesse Welterbe Oberes Mittelrheintal",
+  "lead": "veröffentlicht am R(h)ein ins nächste Lebenskapitel. Du willst etwas bewegen, hast Interesse an Umwelt, Architektur, Kultur oder Tourismus und weißt noch nicht, was du nach der Schule machen möchtest?",
+  "url": "https://www.welterbe-mittelrheintal.de/lag-wom/aktuelles-termine/hochschulmesse",
+  "published": "2026-11-03",
+  "fetched_at": "2026-12-01T22:35:04+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "school",
+   "picks": [
+    "school-2",
+    "school-1"
    ]
   }
  },

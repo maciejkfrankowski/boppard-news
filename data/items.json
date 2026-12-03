@@ -19,6 +19,26 @@
   }
  },
  {
+  "id": "2a9ee847224cc8e7",
+  "source": "vrm",
+  "source_name": "Verkehrsverbund Rhein-Mosel",
+  "category": "verkehr",
+  "title": "Rhein-Lahn-Kreis: 10 Buslinien starten ab dem 13.12.2026 mit neuem Betreiber rund um Diez",
+  "lead": "",
+  "url": "https://www.vrminfo.de/verkehrsverbund/aktuelles/news/detailansicht/rhein-lahn-kreis-10-buslinien-starten-ab-dem-13122026-mit-neuem-betreiber-rund-um-diez/",
+  "published": "2026-12-13",
+  "fetched_at": "2026-12-03T18:01:01+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "bus",
+   "picks": [
+    "bus-3",
+    "bus-1",
+    "bus-2"
+   ]
+  }
+ },
+ {
   "id": "1f03529420af1c92",
   "source": "vrm",
   "source_name": "Verkehrsverbund Rhein-Mosel",
@@ -77,6 +97,46 @@
     "stage-1"
    ],
    "missing": "pipe organ"
+  }
+ },
+ {
+  "id": "3e43c5ed330a25da",
+  "source": "tv-bad-salzig",
+  "source_name": "TV Bad Salzig",
+  "category": "sport",
+  "title": "Jahresabschluss mit Teamgeist",
+  "lead": "Am 30.11.2026 trafen sich die Aktiven und Passiven der Ju-Jutsu Ü-50-Abteilung desTV Bad Salzig. Auch abseits der Matte hat es bei unserer Weihnachtsfeier wieder gepasst. In entspannter Runde ließen die Ju-Jutsu-Oldis…",
+  "url": "https://www.tv-bad-salzig.de/jahresabschluss-mit-teamgeist/",
+  "published": "2026-12-03",
+  "fetched_at": "2026-12-03T18:01:03+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "sport",
+   "picks": [
+    "sport-3",
+    "sport-6"
+   ],
+   "missing": "martial arts mat"
+  }
+ },
+ {
+  "id": "9c4d899086af483a",
+  "source": "vrm",
+  "source_name": "Verkehrsverbund Rhein-Mosel",
+  "category": "verkehr",
+  "title": "Rhein-Lahn-Kreis: Zahlreiche Fahrplanänderungen rund um Bad Ems und Nachbargemeinden",
+  "lead": "Zum Fahrplanwechsel am 13. Dezember 2026 ändern sich die Fahrpläne zahlreicher Buslinien in der Verbandsgemeinde Bad Ems-Nassau. Davon sind teilweise…",
+  "url": "https://www.vrminfo.de/verkehrsverbund/aktuelles/news/detailansicht/rhein-lahn-kreis-zahlreiche-fahrplanaenderungen-rund-um-bad-ems-und-nachbargemeinden/",
+  "published": "2026-12-03",
+  "fetched_at": "2026-12-03T18:01:01+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "bus",
+   "picks": [
+    "bus-3",
+    "bus-1",
+    "bus-5"
+   ]
   }
  },
  {

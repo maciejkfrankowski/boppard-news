@@ -19,6 +19,26 @@
   }
  },
  {
+  "id": "1f03529420af1c92",
+  "source": "vrm",
+  "source_name": "Verkehrsverbund Rhein-Mosel",
+  "category": "verkehr",
+  "title": "VRM: Fahrplanwechsel zum 13.12.26 sowie tarifliche Anpassungen zum 01.01.27",
+  "lead": "Der allgemeine, europaweite Fahrplanwechsel erfolgt in diesem Jahr in der Nacht zum Sonntag, den.",
+  "url": "https://www.vrminfo.de/verkehrsverbund/aktuelles/news/detailansicht/vrm-fahrplanwechsel-zum-131226-sowie-tarifliche-anpassungen-zum-010127/",
+  "published": "2026-12-13",
+  "fetched_at": "2026-12-03T03:47:02+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "bus",
+   "picks": [
+    "bus-1",
+    "bus-6",
+    "bus-3"
+   ]
+  }
+ },
+ {
   "id": "181eda5657921421",
   "source": "kreis",
   "source_name": "Kreisverwaltung Rhein-Hunsrück",
@@ -2708,6 +2728,26 @@
    "picks": [
     "bus-2",
     "bus-1"
+   ]
+  }
+ },
+ {
+  "id": "899a24339afb7c71",
+  "source": "vrm",
+  "source_name": "Verkehrsverbund Rhein-Mosel",
+  "category": "verkehr",
+  "title": "VRMsmart – das neue Tarifangebot in Kooperation mit FAIRTIQ",
+  "lead": "VRMsmart, so heißt das neue, clevere und moderne Tarifangebot des VRM.",
+  "url": "https://www.vrminfo.de/verkehrsverbund/aktuelles/news/detailansicht/vrmsmart-das-neue-tarifangebot-in-kooperation-mit-fairtiq/",
+  "published": "2026-06-01",
+  "fetched_at": "2026-12-03T03:47:02+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "bus",
+   "picks": [
+    "bus-4",
+    "bus-2",
+    "bus-3"
    ]
   }
  },

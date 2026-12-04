@@ -1836,6 +1836,26 @@
   }
  },
  {
+  "id": "4684530b58a47645",
+  "source": "stadt",
+  "source_name": "Stadt Boppard",
+  "category": "stadt",
+  "title": "Waldkalkung in Boppard: Maßnahme im Bereich des Forstamts Boppard beginnt am 19. Oktober 2026",
+  "lead": "Im Bereich des Forstamtes Boppard wird ab dem 19. Oktober 2026 eine Bodenschutzkalkung per Hubschrauber durchgeführt. Beflogen wird der Stadtwald Boppard einschließlich der angrenzenden Ortsbezirke.",
+  "url": "https://www.boppard.de/aktuelles/waldkalkung-in-boppard-massnahme-im-bereich-des-forstamts-boppard-beginnt-am-19-oktober-2026/",
+  "published": "2026-10-12",
+  "fetched_at": "2026-12-04T05:11:04+00:00",
+  "event_date": "",
+  "image": "https://www.boppard.de/aktuelles/waldkalkung-in-boppard-massnahme-im-bereich-des-forstamts-boppard-beginnt-am-19-oktober-2026/waldschutzkalkung-foto-landesforsten-rlp.jpg?cid=12d4.9edg&resize=a8a144%3a1024x768c",
+  "photo_ai": {
+   "topic": "general",
+   "picks": [
+    "general-2"
+   ],
+   "missing": "forest helicopter spraying"
+  }
+ },
+ {
   "id": "abf81fbc3665b23f",
   "source": "kreis",
   "source_name": "Kreisverwaltung Rhein-Hunsrück",

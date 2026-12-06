@@ -1856,6 +1856,26 @@
   }
  },
  {
+  "id": "9c3ac9ceb24e7fc2",
+  "source": "stadt",
+  "source_name": "Stadt Boppard",
+  "category": "stadt",
+  "title": "Naturnahe Kita Winkelholzbande Oppenhausen: Kinder bringen Waldkugelbahn ins Rollen",
+  "lead": "Familienfest im Wald mit besonderem Geschenk der ehemaligen Fuchskinder.",
+  "url": "https://www.boppard.de/aktuelles/naturnahe-kita-winkelholzbande-oppenhausen-kinder-bringen-waldkugelbahn-ins-rollen/",
+  "published": "2026-10-12",
+  "fetched_at": "2026-12-06T22:45:10+00:00",
+  "event_date": "",
+  "image": "https://www.boppard.de/aktuelles/naturnahe-kita-winkelholzbande-oppenhausen-kinder-bringen-waldkugelbahn-ins-rollen/img-3158.jpg?cid=12cv.9e9p&resize=c68bed%3a1024x768c",
+  "photo_ai": {
+   "topic": "school",
+   "picks": [
+    "school-5",
+    "school-6"
+   ]
+  }
+ },
+ {
   "id": "4684530b58a47645",
   "source": "stadt",
   "source_name": "Stadt Boppard",

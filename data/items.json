@@ -79,6 +79,83 @@
   }
  },
  {
+  "id": "db3d1c8b47d4fc4e",
+  "source": "welterbe",
+  "source_name": "Welterbe Oberes Mittelrheintal",
+  "category": "region",
+  "title": "Neuer Förderaufruf Demokratievorhaben",
+  "lead": "veröffentlicht am Einreichung von Projektideen zur Demokratieförderung in 2027",
+  "url": "https://www.welterbe-mittelrheintal.de/lag-wom/aktuelles-termine/foerderaufruf-demokratieprojekte",
+  "published": "2026-12-07",
+  "fetched_at": "2026-12-07T15:13:02+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "notice",
+   "picks": [
+    "notice-4",
+    "notice-3"
+   ]
+  }
+ },
+ {
+  "id": "9ac375c775b86a33",
+  "source": "wasser",
+  "source_name": "RheinHunsrück Wasser",
+  "category": "kreis",
+  "title": "Unterbrechung der Wasserversorgung in der Stadt Emmelshausen am 17.12.2026",
+  "lead": "Wegen notwendiger Baumaßnahmen an der Trinkwasserleitung wird die Unterbrechung der Wasserversorgung in der Stadt Emmelshausen für die Bereiche Rosenstraße, Fliederweg, Geranienweg, Basselscheider Straße 30-40…",
+  "url": "https://rhwasser.de/aktuelles/unterbrechung-der-wasserversorgung-in-der-stadt-emmelshausen-am-17-12-2026/",
+  "published": "2026-12-07",
+  "fetched_at": "2026-12-07T15:12:45+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "water",
+   "picks": [
+    "water-3",
+    "water-2"
+   ]
+  }
+ },
+ {
+  "id": "e003ef5b0e8c477c",
+  "source": "wasser",
+  "source_name": "RheinHunsrück Wasser",
+  "category": "kreis",
+  "title": "Unterbrechung der Wasserversorgung in der Stadt Boppard für den Bereich „Schützenstraße“ am 10.12.2026",
+  "lead": "Wegen notwendiger Baumaßnahmen an der Trinkwasserleitung wird die Unterbrechung der Wasserversorgung in der Stadt Boppard für den Bereich „Schützenstraße“ erforderlich. Die Arbeiten werden am Donnerstag, den 10.12.2026…",
+  "url": "https://rhwasser.de/aktuelles/unterbrechung-der-wasserversorgung-in-der-stadt-boppard-fuer-den-bereich-schuetzenstrasse-am-10-12-2026/",
+  "published": "2026-12-07",
+  "fetched_at": "2026-12-07T15:12:45+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "water",
+   "picks": [
+    "water-3",
+    "water-4"
+   ]
+  }
+ },
+ {
+  "id": "2ab895004abe6e09",
+  "source": "stadt",
+  "source_name": "Stadt Boppard",
+  "category": "stadt",
+  "title": "Stadtbibliothek Boppard: Geschichten-Adventskalender für Bopparder Kitas und Schulen",
+  "lead": "Adventszeit ist Vorlesezeit. Die Stadtbibliothek Boppard beteiligt sich auch in diesem Jahr an den landesweiten Leseförderaktionen „Dezembergeschichten“ und „Adventskalender“ des Landesbibliothekszentrums…",
+  "url": "https://www.boppard.de/aktuelles/stadtbibliothek-boppard-geschichten-adventskalender-fuer-bopparder-kitas-und-schulen/",
+  "published": "2026-12-07",
+  "fetched_at": "2026-12-07T15:12:39+00:00",
+  "event_date": "",
+  "image": "https://www.boppard.de/aktuelles/stadtbibliothek-boppard-geschichten-adventskalender-fuer-bopparder-kitas-und-schulen/aktion-adventskalender-stadtbibliothek.jpg?cid=12yp.9mhy&resize=e3e6ef%3a1024x768c",
+  "photo_ai": {
+   "topic": "library",
+   "picks": [
+    "library-6",
+    "library-3"
+   ]
+  }
+ },
+ {
   "id": "dd1948e61b13cd0d",
   "source": "buga29",
   "source_name": "BUGA 2029",
@@ -1950,6 +2027,26 @@
   }
  },
  {
+  "id": "0f6bea9931e5e63c",
+  "source": "stadt",
+  "source_name": "Stadt Boppard",
+  "category": "stadt",
+  "title": "Vollsperrung Rheinalle in Boppard",
+  "lead": "Im Zuge der Neugestaltung der Rheinallee wird ab Montag, 19. Oktober 2026 bis voraussichtlich Mittwoch, 31. März 2027, die Rheinallee im Bereich ab Hausnummer 32 (unterhalb Fähranleger) bis Karmeliterstraße 1…",
+  "url": "https://www.boppard.de/aktuelles/vollsperrung-rheinalle/",
+  "published": "2026-10-06",
+  "fetched_at": "2026-12-07T15:12:39+00:00",
+  "event_date": "",
+  "image": "https://www.boppard.de/aktuelles/vollsperrung-rheinalle/istock-1171725267-quelle-foottoo-klein.jpg?cid=vj7.9e8v&resize=9874b9%3a1024x768c",
+  "photo_ai": {
+   "topic": "road",
+   "picks": [
+    "road-4",
+    "road-1"
+   ]
+  }
+ },
+ {
   "id": "8d7e9f1d453a7533",
   "source": "vfr-bad-salzig",
   "source_name": "VfR Bad Salzig",
@@ -1983,6 +2080,26 @@
    "picks": [
     "celebration-1",
     "celebration-6"
+   ]
+  }
+ },
+ {
+  "id": "e79d5680fb39d1e6",
+  "source": "stadt",
+  "source_name": "Stadt Boppard",
+  "category": "stadt",
+  "title": "Große Schwimmende Weinprobe 2026: Boppard zeichnet Ministerpräsident Gordon Schnieder als Ehrenwinzer aus",
+  "lead": "Es war ein besonderer Abend im Zeichen des Mittelrheinweins: Bei der Großen Schwimmenden Weinprobe der Stadt Boppard ist der rheinland-pfälzische Ministerpräsident Gordon Schnieder am Donnerstagabend, 1. Oktober 2026…",
+  "url": "https://www.boppard.de/aktuelles/grosse-schwimmende-weinprobe-2026-boppard-zeichnet-ministerpraesident-gordon-schnieder-als-ehrenwinzer-aus/",
+  "published": "2026-10-02",
+  "fetched_at": "2026-12-07T15:12:39+00:00",
+  "event_date": "",
+  "image": "https://www.boppard.de/aktuelles/grosse-schwimmende-weinprobe-2026-boppard-zeichnet-ministerpraesident-gordon-schnieder-als-ehrenwinzer-aus/schwimmende-weinprobe-2026-foto-stadt-boppard-denise-bergfeld-9.jpg?cid=12c1.9cgs&resize=6ffa71%3a1024x768c",
+  "photo_ai": {
+   "topic": "celebration",
+   "picks": [
+    "celebration-4",
+    "celebration-1"
    ]
   }
  },
@@ -2565,6 +2682,25 @@
     "bus-1",
     "bus-3"
    ]
+  }
+ },
+ {
+  "id": "a896fb85a785412f",
+  "source": "kreis",
+  "source_name": "Kreisverwaltung Rhein-Hunsrück",
+  "category": "kreis",
+  "title": "Orange Day 2026: Rhein-Hunsrück-Kreis setzt ein Zeichen gegen digitale Gewalt an Frauen",
+  "lead": "",
+  "url": "https://www.kv-rhk.de/aktuelles/veroeffentlichungen/mitteilungen/orange-day-2026-rhein-hunsrueck-kreis-setzt-ein-zeichen-gegen-digitale-gewalt-an-frauen/",
+  "published": "2026-07-12",
+  "fetched_at": "2026-12-07T15:12:40+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "general",
+   "picks": [
+    "general-1"
+   ],
+   "missing": "orange ribbon"
   }
  },
  {

@@ -2123,6 +2123,27 @@
   }
  },
  {
+  "id": "278cf902d4993335",
+  "source": "stadt",
+  "source_name": "Stadt Boppard",
+  "category": "stadt",
+  "title": "Feierliche Krönung beim Mittelrhein-Weinfest: Neue Weinhoheiten repräsentieren Boppard",
+  "lead": "Rebekka Perll ist neue Bopparder Weinkönigin – David Apel übernimmt das Amt des Bacchus.",
+  "url": "https://www.boppard.de/aktuelles/feierliche-kroenung-beim-mittelrhein-weinfest-neue-weinhoheiten-repraesentieren-boppard/",
+  "published": "2026-09-29",
+  "fetched_at": "2026-12-08T00:27:02+00:00",
+  "event_date": "",
+  "image": "https://www.boppard.de/aktuelles/feierliche-kroenung-beim-mittelrhein-weinfest-neue-weinhoheiten-repraesentieren-boppard/img-0496-1.jpeg?cid=12b7.9bem&resize=a7190c%3a1024x768c",
+  "photo_ai": {
+   "topic": "celebration",
+   "picks": [
+    "celebration-1",
+    "celebration-4",
+    "celebration-6"
+   ]
+  }
+ },
+ {
   "id": "f51df5e0970f4896",
   "source": "vfr-bad-salzig",
   "source_name": "VfR Bad Salzig",

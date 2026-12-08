@@ -79,6 +79,63 @@
   }
  },
  {
+  "id": "5dafac20dba2e36f",
+  "source": "welterbe",
+  "source_name": "Welterbe Oberes Mittelrheintal",
+  "category": "region",
+  "title": "Welterbe-Sekt zum Jubiläum „25 Jahre UNESCO-Welterbe Oberes Mittelrheintal“ gesucht",
+  "lead": "veröffentlicht am Anlässlich des 25-jährigen Jubiläums der Anerkennung des Oberen Mittelrheintals als Welterbestätte der UNESCO lobt der Zweckverband Welterbe Oberes Mittelrheintal den Wettbewerb „Welterbe-Sekt 2027“…",
+  "url": "https://www.welterbe-mittelrheintal.de/zweckverband-wom/aktuelles-zv/welterbe-sekt-gesucht",
+  "published": "2026-12-08",
+  "fetched_at": "2026-12-08T15:28:11+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "notice",
+   "picks": [
+    "notice-1",
+    "notice-4"
+   ]
+  }
+ },
+ {
+  "id": "2ebe4c6c67e73dd1",
+  "source": "wasser",
+  "source_name": "RheinHunsrück Wasser",
+  "category": "kreis",
+  "title": "Frohe Weihnachten wünscht RheinHunsrück Wasser",
+  "lead": "Ob bei einer Tasse Tee, beim gemeinsamen Essen oder bei einem Spaziergang an der frischen Luft – wir wünschen Ihnen, dass Sie in der Weihnachtszeit viele kleine Momente zum Genießen finden. Vielen Dank für Ihr Vertrauen…",
+  "url": "https://rhwasser.de/aktuelles/frohe-weihnachten-wuenscht-rheinhunsrueck-wasser/",
+  "published": "2026-12-08",
+  "fetched_at": "2026-12-08T15:27:57+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "water",
+   "picks": [
+    "water-1"
+   ]
+  }
+ },
+ {
+  "id": "b04a5aad32afbac8",
+  "source": "stadt",
+  "source_name": "Stadt Boppard",
+  "category": "stadt",
+  "title": "Arbeiten am Stromnetz: Vollsperrung Christengasse in Boppard",
+  "lead": "Aufgrund von Arbeiten am Stromnetz wird von Donnerstag bis Freitag, 10. bis 18. Dezember 2026, die Christengasse im Einmündungsbereich Beyerhofgasse bis Ecke Oberstraße in Boppard voll gesperrt.",
+  "url": "https://www.boppard.de/aktuelles/arbeiten-am-stromnetz-vollsperrung-christengasse-in-boppard/",
+  "published": "2026-12-08",
+  "fetched_at": "2026-12-08T15:27:49+00:00",
+  "event_date": "",
+  "image": "https://www.boppard.de/aktuelles/arbeiten-am-stromnetz-vollsperrung-christengasse-in-boppard/istock-1171725267-quelle-foottoo-klein.jpg?cid=vj7.9mlj&resize=2f68f8%3a1024x768c",
+  "photo_ai": {
+   "topic": "road",
+   "picks": [
+    "road-4",
+    "road-1"
+   ]
+  }
+ },
+ {
   "id": "db3d1c8b47d4fc4e",
   "source": "welterbe",
   "source_name": "Welterbe Oberes Mittelrheintal",

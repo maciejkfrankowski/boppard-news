@@ -2311,6 +2311,45 @@
   }
  },
  {
+  "id": "dde8a8702172bdec",
+  "source": "kreis",
+  "source_name": "Kreisverwaltung Rhein-Hunsrück",
+  "category": "kreis",
+  "title": "Neuplanung Linie 621",
+  "lead": "",
+  "url": "https://www.kv-rhk.de/aktuelles/veroeffentlichungen/mitteilungen/neuplanung-linie-621/",
+  "published": "2026-09-12",
+  "fetched_at": "2026-12-09T17:54:43+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "bus",
+   "picks": [
+    "bus-3",
+    "bus-1",
+    "bus-5"
+   ]
+  }
+ },
+ {
+  "id": "14100d448be6009a",
+  "source": "kreis",
+  "source_name": "Kreisverwaltung Rhein-Hunsrück",
+  "category": "kreis",
+  "title": "Angehörigengruppe für Angehörige psychisch erkrankter Menschen wird 2027 fortgeführt",
+  "lead": "",
+  "url": "https://www.kv-rhk.de/aktuelles/veroeffentlichungen/mitteilungen/angehoerigengruppe-fuer-angehoerige-psychisch-erkrankter-menschen-wird-2027-fortgefuehrt/",
+  "published": "2026-09-12",
+  "fetched_at": "2026-12-09T17:54:43+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "health",
+   "picks": [
+    "health-2",
+    "health-1"
+   ]
+  }
+ },
+ {
   "id": "3c9debe64da4be9f",
   "source": "kreis",
   "source_name": "Kreisverwaltung Rhein-Hunsrück",

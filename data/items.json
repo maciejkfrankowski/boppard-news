@@ -63,7 +63,7 @@
   "source": "kreis",
   "source_name": "Kreisverwaltung Rhein-Hunsrück",
   "category": "kreis",
-  "title": "11/26/2026 Adventskonzert der Kreismusikschule Rhein-Hunsrück am 13. Dezember 2026 in Rheinböllen",
+  "title": "Adventskonzert der Kreismusikschule Rhein-Hunsrück am 13. Dezember 2026 in Rheinböllen",
   "lead": "",
   "url": "https://www.kv-rhk.de/aktuelles/veroeffentlichungen/mitteilungen/adventskonzert-der-kreismusikschule-rhein-hunsrueck-am-13-dezember-2026-in-rheinboellen/",
   "published": "2026-12-13",
@@ -75,6 +75,26 @@
     "stage-6",
     "stage-1",
     "stage-5"
+   ]
+  }
+ },
+ {
+  "id": "df7e19eea4775900",
+  "source": "buga29",
+  "source_name": "BUGA 2029",
+  "category": "region",
+  "title": "Bauarbeiten in Rüdesheim am Rhein haben begonnen",
+  "lead": "",
+  "url": "https://www.buga29.de/bauarbeiten-in-ruedesheim-am-rhein-haben-begonnen/",
+  "published": "2026-12-10",
+  "fetched_at": "2026-12-10T19:38:54+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "road",
+   "picks": [
+    "road-4",
+    "road-1",
+    "road-2"
    ]
   }
  },
@@ -1990,6 +2010,26 @@
   }
  },
  {
+  "id": "3ca6c4e740093f2c",
+  "source": "kreis",
+  "source_name": "Kreisverwaltung Rhein-Hunsrück",
+  "category": "kreis",
+  "title": "Gemeindeschwesterplus erweitert Angebot – erste Veranstaltungen im Januar",
+  "lead": "",
+  "url": "https://www.kv-rhk.de/aktuelles/veroeffentlichungen/mitteilungen/gemeindeschwesterplus-erweitert-angebot-erste-veranstaltungen-im-januar/",
+  "published": "2026-10-12",
+  "fetched_at": "2026-12-10T19:38:33+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "general",
+   "picks": [
+    "general-2",
+    "general-6"
+   ],
+   "missing": "community nurse"
+  }
+ },
+ {
   "id": "9c3ac9ceb24e7fc2",
   "source": "stadt",
   "source_name": "Stadt Boppard",
@@ -2307,6 +2347,24 @@
    "topic": "general",
    "picks": [
     "general-1"
+   ]
+  }
+ },
+ {
+  "id": "e30ed2c4a0a75feb",
+  "source": "kreis",
+  "source_name": "Kreisverwaltung Rhein-Hunsrück",
+  "category": "kreis",
+  "title": "Zu Weihnachten Gutes bewirken – Bürgerstiftung Rhein-Hunsrück lädt zum Mitmachen ein",
+  "lead": "",
+  "url": "https://www.kv-rhk.de/aktuelles/veroeffentlichungen/mitteilungen/zu-weihnachten-gutes-bewirken-buergerstiftung-rhein-hunsrueck-laedt-zum-mitmachen-ein/",
+  "published": "2026-09-12",
+  "fetched_at": "2026-12-10T19:38:33+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "celebration",
+   "picks": [
+    "celebration-4"
    ]
   }
  },

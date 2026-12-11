@@ -79,6 +79,47 @@
   }
  },
  {
+  "id": "3165b7f6c1cd67ff",
+  "source": "buga29",
+  "source_name": "BUGA 2029",
+  "category": "region",
+  "title": "Über 15,6 Mio. Euro aus Städtebauförderung und Investitionsstock für Projekte in Lahnstein, Oberwesel und Boppard",
+  "lead": "Im Rahmen ihrer BUGA-Tour durch das Obere Mittelrheintal hat Staatssekretärin Vanessa Fischer den Städten Lahnstein, Oberwesel und Boppard insgesamt rund 15 Millionen Euro aus der Städtebauförderung überreicht. Die…",
+  "url": "https://www.buga29.de/ueber-156-mio-euro-aus-staedtebaufoerderung-und-investitionsstock-fuer-projekte-in-lahnstein-oberwesel-und-boppard/",
+  "published": "2026-12-11",
+  "fetched_at": "2026-12-11T20:50:31+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "council",
+   "picks": [
+    "council-3",
+    "council-6",
+    "council-2"
+   ]
+  }
+ },
+ {
+  "id": "092c0fd63749de01",
+  "source": "stadt",
+  "source_name": "Stadt Boppard",
+  "category": "stadt",
+  "title": "Bauarbeiten: Vollsperrung Proffenstiege in Boppard",
+  "lead": "Aufgrund von Bauarbeiten wird die Proffenstiege in Boppard von Montag bis Mittwoch, 14. bis 16. Dezember 2026, voll gesperrt.",
+  "url": "https://www.boppard.de/aktuelles/bauarbeiten-vollsperrung-proffenstiege-in-boppard/",
+  "published": "2026-12-11",
+  "fetched_at": "2026-12-11T20:49:11+00:00",
+  "event_date": "",
+  "image": "https://www.boppard.de/aktuelles/bauarbeiten-vollsperrung-proffenstiege-in-boppard/istock-1171725267-quelle-foottoo-klein.jpg?cid=vj7.9mpd&resize=dbcafd%3a1024x768c",
+  "photo_ai": {
+   "topic": "road",
+   "picks": [
+    "road-4",
+    "road-1",
+    "road-3"
+   ]
+  }
+ },
+ {
   "id": "347c9f9788670557",
   "source": "stadt",
   "source_name": "Stadt Boppard",

@@ -19,6 +19,26 @@
   }
  },
  {
+  "id": "837a9617cf44d551",
+  "source": "tv-bad-salzig",
+  "source_name": "TV Bad Salzig",
+  "category": "sport",
+  "title": "TV Sebamed Bad Salzig setzt Siegesserie fort",
+  "lead": "Die erste Herrenmannschaft vom TV Sebamed Bad Salzig setzt ihre Siegesserie weiter fort. Am Samstag trafen die Volleyballer aus Bad Salzig in der Großsporthalle Boppard auf die SG Westpfalz. Trainer Niclas von Rhöneck…",
+  "url": "https://www.tv-bad-salzig.de/tv-sebamed-bad-salzig-setzt-siegesserie-fort/",
+  "published": "2026-12-13",
+  "fetched_at": "2026-12-13T19:02:06+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "sport",
+   "picks": [
+    "sport-5",
+    "sport-1",
+    "sport-6"
+   ]
+  }
+ },
+ {
   "id": "2a9ee847224cc8e7",
   "source": "vrm",
   "source_name": "Verkehrsverbund Rhein-Mosel",

@@ -3719,6 +3719,24 @@
   }
  },
  {
+  "id": "92c1f38db7e9caa9",
+  "source": "vrm",
+  "source_name": "Verkehrsverbund Rhein-Mosel",
+  "category": "verkehr",
+  "title": "AW-bike: Erfolgreicher Abschluss des zweiten Betriebsjahres",
+  "lead": "Das kreiseigene E-Bike-Verleihsystem AW-bike geht ins dritte Jahr.",
+  "url": "https://www.vrminfo.de/verkehrsverbund/aktuelles/news/detailansicht/aw-bike-erfolgreicher-abschluss-des-zweiten-betriebsjahres/",
+  "published": "2026-04-02",
+  "fetched_at": "2026-12-13T02:43:10+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "general",
+   "picks": [
+    "general-4"
+   ]
+  }
+ },
+ {
   "id": "6c6a660e378b9737",
   "source": "kreis",
   "source_name": "Kreisverwaltung Rhein-Hunsrück",
@@ -3808,6 +3826,26 @@
    "picks": [
     "water-6",
     "water-4"
+   ]
+  }
+ },
+ {
+  "id": "a65d27f774545716",
+  "source": "vrm",
+  "source_name": "Verkehrsverbund Rhein-Mosel",
+  "category": "verkehr",
+  "title": "Der Große Wagen. Immer für Euch da.",
+  "lead": "Eine gute Nachricht für alle, die pendeln: Die Preise bei Bus und Bahn bleiben aktuell unverändert.",
+  "url": "https://www.vrminfo.de/verkehrsverbund/aktuelles/news/detailansicht/der-grosse-wagen-immer-fuer-euch-da/",
+  "published": "2026-03-17",
+  "fetched_at": "2026-12-13T02:43:10+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "bus",
+   "picks": [
+    "bus-3",
+    "bus-6",
+    "bus-2"
    ]
   }
  },

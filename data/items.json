@@ -19,6 +19,125 @@
   }
  },
  {
+  "id": "be9e63cbe15a45fb",
+  "source": "buga29",
+  "source_name": "BUGA 2029",
+  "category": "region",
+  "title": "BUGA29 stellt Weichen für den touristischen Vertrieb",
+  "lead": "Aufsichtsrat beschließt Ticketstruktur, Eintrittspreise und Rabattregelungen für die Bundesgartenschau 2029 im Oberen Mittelrheintal. The post BUGA29 stellt Weichen für den touristischen Vertrieb first appeared on…",
+  "url": "https://www.buga29.de/buga29-stellt-weichen-fuer-den-touristischen-vertrieb/",
+  "published": "2026-12-14",
+  "fetched_at": "2026-12-14T20:47:56+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "general",
+   "picks": [
+    "general-2",
+    "general-1"
+   ]
+  }
+ },
+ {
+  "id": "30a067a6c5fdc065",
+  "source": "wasser",
+  "source_name": "RheinHunsrück Wasser",
+  "category": "kreis",
+  "title": "Rahmenvertrag Trinkwasseruntersuchung 2027/28 ausgeschrieben",
+  "lead": "RheinHunsrück Wasser schreibt einen Rahmenvertrag für Trinkwasseruntersuchungen aus. Gesucht wird ein Dienstleister, der ab Februar 2027 regelmäßige Kontrollen der Trinkwasserqualität durchführt und Wasserproben nach…",
+  "url": "https://rhwasser.de/vergabeverfahren-aktuell/rahmenvertrag-trinkwasseruntersuchung-2027-28-ausgeschrieben/",
+  "published": "2026-12-14",
+  "fetched_at": "2026-12-14T20:47:38+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "water",
+   "picks": [
+    "water-1",
+    "water-5"
+   ]
+  }
+ },
+ {
+  "id": "cc0310388b3f6c5c",
+  "source": "stadt",
+  "source_name": "Stadt Boppard",
+  "category": "stadt",
+  "title": "Rente beantragen: Neue Termine ab Januar 2027 in Boppard",
+  "lead": "Der Versichertenberater der Deutschen Rentenversicherung Bund, Hans-Werner Gäb, nimmt bei der Stadtverwaltung Boppard Renten- und Kontenklärungsanträge entgegen – unabhängig davon, bei welchem Rentenversicherungsträger…",
+  "url": "https://www.boppard.de/aktuelles/rente-beantragen-neue-termine-ab-januar-2027-in-boppard/",
+  "published": "2026-12-14",
+  "fetched_at": "2026-12-14T20:47:31+00:00",
+  "event_date": "",
+  "image": "https://www.boppard.de/aktuelles/rente-beantragen-neue-termine-ab-januar-2027-in-boppard/old-4014029-1280-pixabay.jpg?cid=vw4.9mva&resize=aa307f%3a1024x768c",
+  "photo_ai": {
+   "topic": "notice",
+   "picks": [
+    "notice-4",
+    "notice-5",
+    "notice-3"
+   ]
+  }
+ },
+ {
+  "id": "690f9c1b0bd9e5b9",
+  "source": "stadt",
+  "source_name": "Stadt Boppard",
+  "category": "stadt",
+  "title": "Stadtbibliothek Boppard macht Weihnachtsferien",
+  "lead": "Wer sich über die Feiertage noch mit Lesestoff, Filmen oder anderen Medien aus der Stadtbibliothek Boppard versorgen möchte, hat dazu bis einschließlich Dienstag, 22. Dezember 2026, Gelegenheit.",
+  "url": "https://www.boppard.de/aktuelles/stadtbibliothek-boppard-macht-weihnachtsferien/",
+  "published": "2026-12-14",
+  "fetched_at": "2026-12-14T20:47:31+00:00",
+  "event_date": "",
+  "image": "https://www.boppard.de/aktuelles/stadtbibliothek-boppard-macht-weihnachtsferien/weihnachtsschliessung-stadtbibliothek-2.jpg?cid=12za.9mup&resize=c469ae%3a1024x768c",
+  "photo_ai": {
+   "topic": "library",
+   "picks": [
+    "library-1",
+    "library-4"
+   ]
+  }
+ },
+ {
+  "id": "3d74230f802129a6",
+  "source": "stadt",
+  "source_name": "Stadt Boppard",
+  "category": "stadt",
+  "title": "Treibjagden am 19. Dezember 2026 und 8. Januar 2027: Wanderwege in den betroffenen Gebieten meiden",
+  "lead": "Im Dezember 2026 und Januar 2027 finden in den Bopparder Jagdrevieren Treibjagden statt. Davon betroffen sind auch beliebte Wanderwege.",
+  "url": "https://www.boppard.de/aktuelles/treibjagden-am-19-dezember-2026-und-8-januar-2027-wanderwege-in-den-betroffenen-gebieten-meiden/",
+  "published": "2026-12-14",
+  "fetched_at": "2026-12-14T20:47:31+00:00",
+  "event_date": "",
+  "image": "https://www.boppard.de/aktuelles/treibjagden-am-19-dezember-2026-und-8-januar-2027-wanderwege-in-den-betroffenen-gebieten-meiden/treibjagd-foto-istock-animaflora-1086897272-klein.jpg?cid=vla.9mty&resize=bff7a4%3a1024x768c",
+  "photo_ai": {
+   "topic": "general",
+   "picks": [
+    "general-2"
+   ],
+   "missing": "forest trail"
+  }
+ },
+ {
+  "id": "19d011b389c1848a",
+  "source": "stadt",
+  "source_name": "Stadt Boppard",
+  "category": "stadt",
+  "title": "Forstamt Boppard: Weihnachtsbäume aus dem Stadtwald Boppard",
+  "lead": "Frische Nordmanntannen aus regionaler und nachhaltiger Forstwirtschaft.",
+  "url": "https://www.boppard.de/aktuelles/forstamt-boppard-weihnachtsbaeume-aus-dem-stadtwald-boppard/",
+  "published": "2026-12-14",
+  "fetched_at": "2026-12-14T20:47:31+00:00",
+  "event_date": "",
+  "image": "https://www.boppard.de/aktuelles/forstamt-boppard-weihnachtsbaeume-aus-dem-stadtwald-boppard/weihnachtsbaum-geschmueckt.jpg?cid=12zv.9mta&resize=822a04%3a1024x768c",
+  "photo_ai": {
+   "topic": "celebration",
+   "picks": [
+    "celebration-4"
+   ],
+   "missing": "christmas tree"
+  }
+ },
+ {
   "id": "837a9617cf44d551",
   "source": "tv-bad-salzig",
   "source_name": "TV Bad Salzig",

@@ -19,6 +19,27 @@
   }
  },
  {
+  "id": "e9c4cb78c95228ea",
+  "source": "stadt",
+  "source_name": "Stadt Boppard",
+  "category": "stadt",
+  "title": "Aus der Sitzung des Stadtrates vom 14. Dezember 2026",
+  "lead": "Am 14. Dezember 2026 hat der Stadtrat Boppard in öffentlicher Sitzung zahlreiche Beschlüsse gefasst.",
+  "url": "https://www.boppard.de/aktuelles/aus-der-sitzung-des-stadtrates-vom-14-dezember-2026/",
+  "published": "2026-12-15",
+  "fetched_at": "2026-12-15T12:35:08+00:00",
+  "event_date": "",
+  "image": "https://www.boppard.de/aktuelles/aus-der-sitzung-des-stadtrates-vom-14-dezember-2026/a6406152-verbessert-rr-1.jpg?cid=120t.9n4d&resize=5cb58e%3a1024x768c",
+  "photo_ai": {
+   "topic": "council",
+   "picks": [
+    "council-1",
+    "council-3",
+    "council-5"
+   ]
+  }
+ },
+ {
   "id": "be9e63cbe15a45fb",
   "source": "buga29",
   "source_name": "BUGA 2029",

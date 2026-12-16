@@ -39,6 +39,46 @@
   }
  },
  {
+  "id": "d9a43b0b42295090",
+  "source": "wasser",
+  "source_name": "RheinHunsrück Wasser",
+  "category": "kreis",
+  "title": "Grünflächenpflege 2027 ausgeschrieben",
+  "lead": "RheinHunsrück Wasser schreibt die Pflege seiner Grün- und Außenanlagen für das Jahr 2027 öffentlich aus. Zu den Arbeiten zählen unter anderem das Mähen und Mulchen von Rasenflächen, der Rückschnitt von Hecken und…",
+  "url": "https://rhwasser.de/vergabeverfahren-aktuell/gruenflaechenpflege-2027-ausgeschrieben/",
+  "published": "2026-12-16",
+  "fetched_at": "2026-12-16T15:22:08+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "notice",
+   "picks": [
+    "notice-4",
+    "notice-1"
+   ]
+  }
+ },
+ {
+  "id": "2123520e553115c3",
+  "source": "stadt",
+  "source_name": "Stadt Boppard",
+  "category": "stadt",
+  "title": "Neugestaltung Bopparder Rheinallee: Inklusive und generationenübergreifende Fitnessanlage nimmt Gestalt an",
+  "lead": "Fitnessgeräte an der Ome-Anlage sind aufgestellt – Taktiler Bereich für Sehbehinderte folgt im Frühjahr.",
+  "url": "https://www.boppard.de/aktuelles/neugestaltung-bopparder-rheinallee-inklusive-und-generationenuebergreifende-fitnessanlage-nimmt-gestalt-an/",
+  "published": "2026-12-16",
+  "fetched_at": "2026-12-16T15:21:56+00:00",
+  "event_date": "",
+  "image": "https://www.boppard.de/aktuelles/neugestaltung-bopparder-rheinallee-inklusive-und-generationenuebergreifende-fitnessanlage-nimmt-gestalt-an/a6400254.jpg?cid=1317.9ncs&resize=e62488%3a1024x768c",
+  "photo_ai": {
+   "topic": "general",
+   "picks": [
+    "general-2",
+    "general-5"
+   ],
+   "missing": "outdoor fitness equipment"
+  }
+ },
+ {
   "id": "e9c4cb78c95228ea",
   "source": "stadt",
   "source_name": "Stadt Boppard",

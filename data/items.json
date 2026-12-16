@@ -1,5 +1,25 @@
 [
  {
+  "id": "d46a4222b5df054b",
+  "source": "kreis",
+  "source_name": "Kreisverwaltung Rhein-Hunsrück",
+  "category": "kreis",
+  "title": "12/15/2026 Umstrukturierungsanträge für Rebpflanzungen im Jahr 2027",
+  "lead": "12/15/2026 Die Kreisverwaltung des Rhein-Hunsrück-Kreises weist darauf hin, dass ab Montag,, Anträge für die Teilnahme am EU-Umstrukturierungsprogramm für Rebpflanzungen im Jahr 2027 gestellt werden können.",
+  "url": "https://www.kv-rhk.de/aktuelles/veroeffentlichungen/mitteilungen/umstrukturierungsantraege-fuer-rebpflanzungen-im-jahr-2027/",
+  "published": "2027-01-04",
+  "fetched_at": "2026-12-16T00:19:28+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "notice",
+   "picks": [
+    "notice-4",
+    "notice-6"
+   ],
+   "missing": "vineyard rows"
+  }
+ },
+ {
   "id": "9a024f64f806692f",
   "source": "kreis",
   "source_name": "Kreisverwaltung Rhein-Hunsrück",

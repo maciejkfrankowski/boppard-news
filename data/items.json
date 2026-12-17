@@ -1,5 +1,24 @@
 [
  {
+  "id": "c0ab41543c8570a0",
+  "source": "kreis",
+  "source_name": "Kreisverwaltung Rhein-Hunsrück",
+  "category": "kreis",
+  "title": "12/17/2026 Schließung der Außenstelle der KFZ-Zulassungsstelle in Boppard vom 4. bis",
+  "lead": "",
+  "url": "https://www.kv-rhk.de/aktuelles/veroeffentlichungen/mitteilungen/schliessung-der-aussenstelle-der-kfz-zulassungsstelle-in-boppard-vom-4-bis-8-januar-2027/",
+  "published": "2027-01-08",
+  "fetched_at": "2026-12-17T10:56:26+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "notice",
+   "picks": [
+    "notice-5",
+    "notice-3"
+   ]
+  }
+ },
+ {
   "id": "d46a4222b5df054b",
   "source": "kreis",
   "source_name": "Kreisverwaltung Rhein-Hunsrück",

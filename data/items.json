@@ -58,12 +58,50 @@
   }
  },
  {
+  "id": "2e7994db0adb7c7a",
+  "source": "tv-bad-salzig",
+  "source_name": "TV Bad Salzig",
+  "category": "sport",
+  "title": "TV Sebamed Bad Salzig gewinnt mit 3:1 knapp gegen VC Mainz",
+  "lead": "Die Sebamed-Volleys erarbeiten sich gegen den VC Mainz den nächsten Pflichtspielsieg. Im Kader des Oberligisten fehlten zwar zwei Stammspieler als Mittelblocker. Die von Trainer Niclas von Rhöneck aufgestellten Spieler…",
+  "url": "https://www.tv-bad-salzig.de/tv-sebamed-bad-salzig-gewinnt-mit-31-knapp-gegen-vc-mainz/",
+  "published": "2026-12-21",
+  "fetched_at": "2026-12-21T20:10:06+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "sport",
+   "picks": [
+    "sport-5",
+    "sport-3"
+   ]
+  }
+ },
+ {
+  "id": "25cb2180a5259c36",
+  "source": "tv-bad-salzig",
+  "source_name": "TV Bad Salzig",
+  "category": "sport",
+  "title": "TV-Wanderer genießen Adventswanderung und Jahresabschluss",
+  "lead": "Der TV Bad Salzig hatte seine Wanderfreunde zur traditionellen Adventswanderung eingeladen. Nach dem Treffen am Bahnhof ging es bei nebliger Winterwitterung über den Kaufmanns- Pfad hinauf zum Eisenbolz. Vorbei am…",
+  "url": "https://www.tv-bad-salzig.de/tv-wanderer-geniessen-adventswanderung-und-jahresabschluss/",
+  "published": "2026-12-21",
+  "fetched_at": "2026-12-21T20:10:06+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "general",
+   "picks": [
+    "general-2",
+    "general-5"
+   ]
+  }
+ },
+ {
   "id": "6957de8e52735858",
   "source": "wasser",
   "source_name": "RheinHunsrück Wasser",
   "category": "kreis",
   "title": "RheinHunsrück Wasser passt Preise zum 1.1.2027 an",
-  "lead": "In der Sitzung vom 30.11.2026 hat die Verbandsversammlung des RheinHunsrück Wasser Zweckverbandes die Anpassung der Preise für die Trinkwasserversorgung ab dem 01.01.2027 beschlossen. Die letzte Preisanpassung erfolgte…",
+  "lead": "Die Verbandsversammlung des RheinHunsrück Wasser Zweckverbandes hat in ihrer Sitzung am 30. November 2026 eine Anpassung der Trinkwasserpreise zum 1. Januar 2027 beschlossen. Die letzte Preisanpassung erfolgte zum 1…",
   "url": "https://rhwasser.de/aktuelles/rheinhunsrueck-wasser-passt-preise-zum-1-1-2027-an/",
   "published": "2026-12-21",
   "fetched_at": "2026-12-21T11:45:28+00:00",

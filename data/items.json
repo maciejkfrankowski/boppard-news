@@ -58,6 +58,63 @@
   }
  },
  {
+  "id": "6957de8e52735858",
+  "source": "wasser",
+  "source_name": "RheinHunsrück Wasser",
+  "category": "kreis",
+  "title": "RheinHunsrück Wasser passt Preise zum 1.1.2027 an",
+  "lead": "In der Sitzung vom 30.11.2026 hat die Verbandsversammlung des RheinHunsrück Wasser Zweckverbandes die Anpassung der Preise für die Trinkwasserversorgung ab dem 01.01.2027 beschlossen. Die letzte Preisanpassung erfolgte…",
+  "url": "https://rhwasser.de/aktuelles/rheinhunsrueck-wasser-passt-preise-zum-1-1-2027-an/",
+  "published": "2026-12-21",
+  "fetched_at": "2026-12-21T11:45:28+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "water",
+   "picks": [
+    "water-1",
+    "water-5"
+   ]
+  }
+ },
+ {
+  "id": "e77efc12a686caf1",
+  "source": "wasser",
+  "source_name": "RheinHunsrück Wasser",
+  "category": "kreis",
+  "title": "Auftrag über Bauarbeiten an Trinkwasserleitungen am Wasserwerk St. Sebastian vergeben",
+  "lead": "Auch wir können nicht alles allein! Zur effizienten und effektiven Aufgabenerfüllung müssen wir beständig Lieferungen und Leistungen bei externen Partnern beschaffen. Partner müssen dabei sorgfältig ausgewählt und die…",
+  "url": "https://rhwasser.de/vergabeverfahren-abgeschlossen/auftrag-ueber-bauarbeiten-an-trinkwasserleitungen-am-wasserwerk-st-sebastian-vergeben/",
+  "published": "2026-12-21",
+  "fetched_at": "2026-12-21T11:45:28+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "water",
+   "picks": [
+    "water-3",
+    "water-4"
+   ]
+  }
+ },
+ {
+  "id": "17de3928cf3b25c0",
+  "source": "wasser",
+  "source_name": "RheinHunsrück Wasser",
+  "category": "kreis",
+  "title": "Erneuerung der Trinkwasserleitung Am Werlauer Hang in St. Goar – zeitweise Vollsperrung",
+  "lead": "RheinHunsrück Wasser erneuert voraussichtlich ab Montag, 11. Januar 2027, die Trinkwasserleitung in der Straße Am Werlauer Hang in St. Goar. Der Baubeginn ist witterungsabhängig. Die Arbeiten werden nach aktuellem…",
+  "url": "https://rhwasser.de/aktuelles/erneuerung-der-trinkwasserleitung-am-werlauer-hang-in-st-goar-zeitweise-vollsperrung/",
+  "published": "2026-12-21",
+  "fetched_at": "2026-12-21T11:45:28+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "water",
+   "picks": [
+    "water-3",
+    "water-4"
+   ]
+  }
+ },
+ {
   "id": "c599b4f9f9bbdfc6",
   "source": "welterbe",
   "source_name": "Welterbe Oberes Mittelrheintal",
@@ -4106,6 +4163,25 @@
     "water-6",
     "water-4"
    ]
+  }
+ },
+ {
+  "id": "e08bb8840c05bf17",
+  "source": "vrm",
+  "source_name": "Verkehrsverbund Rhein-Mosel",
+  "category": "verkehr",
+  "title": "Einführung digitale GästeKarte",
+  "lead": "Premiere in Boppard: Die Bopparder GästeKarte wird digital",
+  "url": "https://www.vrminfo.de/verkehrsverbund/aktuelles/news/detailansicht/premiere-in-boppard-die-bopparder-gaestekarte-wird-digital/",
+  "published": "2026-03-17",
+  "fetched_at": "2026-12-21T11:45:32+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "general",
+   "picks": [
+    "general-1"
+   ],
+   "missing": "smartphone app"
   }
  },
  {

@@ -58,6 +58,26 @@
   }
  },
  {
+  "id": "a41da291f413be6b",
+  "source": "wasser",
+  "source_name": "RheinHunsrück Wasser",
+  "category": "kreis",
+  "title": "Rahmenvertrag Wasserzählerlieferung 2027 für den RheinHunsrück Wasser Zweckverband vergeben",
+  "lead": "Auch wir können nicht alles allein! Zur effizienten und effektiven Aufgabenerfüllung müssen wir beständig Lieferungen und Leistungen bei externen Partnern beschaffen. Partner müssen dabei sorgfältig ausgewählt und die…",
+  "url": "https://rhwasser.de/vergabeverfahren-abgeschlossen/rahmenvertrag-wasserzaehlerlieferung-2027-fuer-den-rheinhunsrueck-wasser-zweckverband-vergeben/",
+  "published": "2026-12-22",
+  "fetched_at": "2026-12-22T11:30:47+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "notice",
+   "picks": [
+    "notice-6",
+    "notice-4",
+    "notice-3"
+   ]
+  }
+ },
+ {
   "id": "2e7994db0adb7c7a",
   "source": "tv-bad-salzig",
   "source_name": "TV Bad Salzig",
@@ -170,6 +190,26 @@
     "council-1",
     "council-5"
    ]
+  }
+ },
+ {
+  "id": "1fb312dd8a00b74d",
+  "source": "kreis",
+  "source_name": "Kreisverwaltung Rhein-Hunsrück",
+  "category": "kreis",
+  "title": "12/22/2026 Einzelnachweis der Hasenpest bei einem wild lebenden Feldhasen",
+  "lead": "12/22/2026 Bei einem in der Gemarkung Neuerkirch (Verbandsgemeinde Simmern-Rheinböllen) tot aufgefundenen Feldhasen wurde der Erreger der Hasenpest (Tularämie) nachgewiesen. Dies ergab die Untersuchung durch das…",
+  "url": "https://www.kv-rhk.de/aktuelles/veroeffentlichungen/mitteilungen/einzelnachweis-der-hasenpest-bei-einem-wild-lebenden-feldhasen/",
+  "published": "2026-12-17",
+  "fetched_at": "2026-12-22T11:30:42+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "health",
+   "picks": [
+    "health-4",
+    "health-6"
+   ],
+   "missing": "wild hare"
   }
  },
  {

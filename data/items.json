@@ -39,6 +39,26 @@
   }
  },
  {
+  "id": "3466e11e9fa1a397",
+  "source": "wasser",
+  "source_name": "RheinHunsrück Wasser",
+  "category": "kreis",
+  "title": "Neues Dach für das Pumpwerk Silberberg",
+  "lead": "Auch wir können nicht alles allein! Zur effizienten und effektiven Aufgabenerfüllung müssen wir beständig Lieferungen und Leistungen bei externen Partnern beschaffen. Partner müssen dabei sorgfältig ausgewählt und die…",
+  "url": "https://rhwasser.de/vergabeverfahren-abgeschlossen/neues-dach-fuer-hochbehaelter-in-kastellaun-2/",
+  "published": "2026-12-23",
+  "fetched_at": "2026-12-23T11:27:07+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "water",
+   "picks": [
+    "water-4",
+    "water-3"
+   ],
+   "missing": "pumping station"
+  }
+ },
+ {
   "id": "9a024f64f806692f",
   "source": "kreis",
   "source_name": "Kreisverwaltung Rhein-Hunsrück",
@@ -230,6 +250,27 @@
     "general-6",
     "general-1"
    ]
+  }
+ },
+ {
+  "id": "3a8138b8b732667d",
+  "source": "kreis",
+  "source_name": "Kreisverwaltung Rhein-Hunsrück",
+  "category": "kreis",
+  "title": "12/23/2026 Weitere Ausrüstungsergänzung für den Waldbrandzug: Kreis beschafft Transportanhänger für das ATV",
+  "lead": "12/23/2026 Am konnte sich der Waldbrandzug über eine weitere wichtige Ergänzung seiner Ausrüstung freuen. Die Kreisverwaltung hat einen speziell für den Transport des ATV (All-Terrain-Vehicle) ausgelegten Anhänger…",
+  "url": "https://www.kv-rhk.de/aktuelles/veroeffentlichungen/mitteilungen/weitere-ausruestungsergaenzung-fuer-den-waldbrandzug-kreis-beschafft-transportanhaenger-fuer-das-atv/",
+  "published": "2026-12-16",
+  "fetched_at": "2026-12-23T11:27:00+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "fire",
+   "picks": [
+    "fire-5",
+    "fire-3",
+    "fire-1"
+   ],
+   "missing": "atv trailer"
   }
  },
  {

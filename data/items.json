@@ -39,6 +39,47 @@
   }
  },
  {
+  "id": "dc2507f7bb581ad7",
+  "source": "ruderclub",
+  "source_name": "Ruderclub Germania Boppard",
+  "category": "sport",
+  "title": "Wintergrillen",
+  "lead": "Wenn draußen die Temperaturen sinken und die Ruderboote im Winterlager ruhen, sorgt der RCGB am Bootshaus für warme Stimmung. Am Samstag, den 19.12. hatte der RCGB zum diesjährigen Wintergrillen auf das Vereinsgelände…",
+  "url": "https://rcgb1922.de/2026/12/27/wintergrillen/",
+  "published": "2026-12-27",
+  "fetched_at": "2026-12-27T17:20:00+00:00",
+  "event_date": "",
+  "image": "https://rcgb1922.de/wp-content/uploads/2026/12/Wintergrillen-Jutta-Buesch-2.jpg",
+  "photo_ai": {
+   "topic": "celebration",
+   "picks": [
+    "celebration-4",
+    "celebration-6"
+   ],
+   "missing": "rowing boats"
+  }
+ },
+ {
+  "id": "c1207c4c9db73658",
+  "source": "ruderclub",
+  "source_name": "Ruderclub Germania Boppard",
+  "category": "sport",
+  "title": "Essen im Club",
+  "lead": "Liebgewordene Traditionen werden gerne Fortgesetzt. Deshalb hat der Ruderclub Germania Boppard seine Mitglieder zum Essen im Club am 20.11.2026 in die Severus Stube nach Boppard eingeladen. 34 Ruderkameradinnen und…",
+  "url": "https://rcgb1922.de/2026/12/27/essen-im-club/",
+  "published": "2026-12-27",
+  "fetched_at": "2026-12-27T17:20:00+00:00",
+  "event_date": "",
+  "image": "https://rcgb1922.de/wp-content/uploads/2026/12/Ehrung-Essen-im-Club-Fotograf-Liza-Galeazzi.jpg",
+  "photo_ai": {
+   "topic": "celebration",
+   "picks": [
+    "celebration-4",
+    "celebration-6"
+   ]
+  }
+ },
+ {
   "id": "3466e11e9fa1a397",
   "source": "wasser",
   "source_name": "RheinHunsrück Wasser",

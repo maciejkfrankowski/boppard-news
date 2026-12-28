@@ -39,6 +39,25 @@
   }
  },
  {
+  "id": "b0c6a6f6fdcd2e47",
+  "source": "wasser",
+  "source_name": "RheinHunsrück Wasser",
+  "category": "kreis",
+  "title": "Mit frischem Wasser ins neue Jahr!",
+  "lead": "Während um Mitternacht die Sektkorken knallen, der Himmel bunt leuchtet und wir gemeinsam auf das neue Jahr anstoßen, läuft bei RheinHunsrück Wasser alles wie gewohnt weiter. Denn unsere Trinkwasserversorgung kennt…",
+  "url": "https://rhwasser.de/aktuelles/mit-frischem-wasser-ins-neue-jahr/",
+  "published": "2026-12-28",
+  "fetched_at": "2026-12-28T13:00:36+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "water",
+   "picks": [
+    "water-1",
+    "water-5"
+   ]
+  }
+ },
+ {
   "id": "dc2507f7bb581ad7",
   "source": "ruderclub",
   "source_name": "Ruderclub Germania Boppard",
@@ -181,7 +200,7 @@
   "source": "wasser",
   "source_name": "RheinHunsrück Wasser",
   "category": "kreis",
-  "title": "RheinHunsrück Wasser passt Preise zum 1.1.2027 an",
+  "title": "RheinHunsrück Wasser muss Preise zum 1.1.2027 anpassen",
   "lead": "Die Verbandsversammlung des RheinHunsrück Wasser Zweckverbandes hat in ihrer Sitzung am 30. November 2026 eine Anpassung der Trinkwasserpreise zum 1. Januar 2027 beschlossen. Die letzte Preisanpassung erfolgte zum 1…",
   "url": "https://rhwasser.de/aktuelles/rheinhunsrueck-wasser-passt-preise-zum-1-1-2027-an/",
   "published": "2026-12-21",

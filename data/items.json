@@ -39,6 +39,65 @@
   }
  },
  {
+  "id": "1fe63d5e8a54cdd2",
+  "source": "regionalrat",
+  "source_name": "Regionalrat Wirtschaft Rhein-Hunsrück",
+  "category": "wirtschaft",
+  "title": "„Deine Zukunft. Dein Studium. Dein Welterbe.“ Hochschulmesse Welterbe Oberes Mittelrheintal",
+  "lead": "Hochschulmesse in St. Goar gibt am 19. Februar Einblicke in Studiengänge regionaler Hochschulen und Berufsperspektiven. Der Schwerpunkt liegt auf Studienangebote mit räumlichem Fokus und Zusammenhang zum Mittelrheintal",
+  "url": "https://www.rhein-hunsrueck.de/news/deine-zukunft-dein-studium-dein-welterbe-hochschulmesse-welterbe-oberes-mittelrheintal-s232474",
+  "published": "2026-12-29",
+  "fetched_at": "2026-12-29T12:28:00+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "school",
+   "picks": [
+    "school-2",
+    "school-3",
+    "school-1"
+   ]
+  }
+ },
+ {
+  "id": "72fa574e58afab8d",
+  "source": "regionalrat",
+  "source_name": "Regionalrat Wirtschaft Rhein-Hunsrück",
+  "category": "wirtschaft",
+  "title": "Ein frohes neues Jahr 2027!",
+  "lead": "Der ReWi wünscht Ihnen ein erfolgreiches neues Jahr 2027!",
+  "url": "https://www.rhein-hunsrueck.de/news/ein-frohes-neues-jahr-2027-s232477",
+  "published": "2026-12-29",
+  "fetched_at": "2026-12-29T12:28:00+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "celebration",
+   "picks": [
+    "celebration-1",
+    "celebration-4"
+   ]
+  }
+ },
+ {
+  "id": "c9ef152513b993aa",
+  "source": "regionalrat",
+  "source_name": "Regionalrat Wirtschaft Rhein-Hunsrück",
+  "category": "wirtschaft",
+  "title": "Neue Mitglieder seit JULI 2026",
+  "lead": "Das Netzwerk des Regionalrats Wirtschaft Rhein-Hunsrück wächst weiter:",
+  "url": "https://www.rhein-hunsrueck.de/news/neue-mitglieder-seit-juli-2026-s232479",
+  "published": "2026-12-29",
+  "fetched_at": "2026-12-29T12:28:00+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "general",
+   "picks": [
+    "general-1",
+    "general-3"
+   ],
+   "missing": "business network"
+  }
+ },
+ {
   "id": "b0c6a6f6fdcd2e47",
   "source": "wasser",
   "source_name": "RheinHunsrück Wasser",
@@ -653,6 +712,26 @@
     "council-2",
     "council-3"
    ]
+  }
+ },
+ {
+  "id": "2c027fdf49d645fd",
+  "source": "regionalrat",
+  "source_name": "Regionalrat Wirtschaft Rhein-Hunsrück",
+  "category": "wirtschaft",
+  "title": "Netzwerktreffen für Gründer*innen - Rückblick",
+  "lead": "Am 10.12. fand das Treffen in den neuen Büroräumlichkeiten des ReWi statt - ein schöner Jahresausklang.",
+  "url": "https://www.rhein-hunsrueck.de/news/netzwerktreffen-fuer-gruenderinnen-rueckblick-s232475",
+  "published": "2026-12-10",
+  "fetched_at": "2026-12-29T12:28:00+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "general",
+   "picks": [
+    "general-1",
+    "general-3"
+   ],
+   "missing": "founders networking"
   }
  },
  {

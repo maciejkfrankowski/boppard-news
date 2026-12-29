@@ -197,6 +197,26 @@
   }
  },
  {
+  "id": "5e8c34776cb923ef",
+  "source": "tv-bad-salzig",
+  "source_name": "TV Bad Salzig",
+  "category": "sport",
+  "title": "AMAYA sucht Verstärkung!",
+  "lead": "Du bist zwischen 10 und 15 Jahre alt und hast Spaß am Tanzen? Dann werde Teil unserer Schautanzgruppe AMAYA! Wir freuen uns auf neue tanzbegeisterte Gesichter in unserer bestehenden Gruppe. Trainingsstart: 15.01.2027…",
+  "url": "https://www.tv-bad-salzig.de/amaya-sucht-verstaerkung/",
+  "published": "2026-12-22",
+  "fetched_at": "2026-12-29T18:42:45+00:00",
+  "event_date": "",
+  "photo_ai": {
+   "topic": "stage",
+   "picks": [
+    "stage-2",
+    "stage-1"
+   ],
+   "missing": "dance class"
+  }
+ },
+ {
   "id": "a41da291f413be6b",
   "source": "wasser",
   "source_name": "RheinHunsrück Wasser",

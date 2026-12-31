@@ -2935,6 +2935,47 @@
   }
  },
  {
+  "id": "07afd001c84ca9d1",
+  "source": "stadt",
+  "source_name": "Stadt Boppard",
+  "category": "stadt",
+  "title": "Spatenstich zum Projektstart: Neugestaltung der Rheinallee in Boppard beginnt",
+  "lead": "Großprojekt am Rhein verbindet neue Aufenthaltsqualität, mehr Grün und eine moderne Promenade.",
+  "url": "https://www.boppard.de/aktuelles/spatenstich-zum-projektstart-neugestaltung-der-rheinallee-in-boppard-beginnt/",
+  "published": "2026-09-24",
+  "fetched_at": "2026-12-31T12:16:02+00:00",
+  "event_date": "",
+  "image": "https://www.boppard.de/aktuelles/spatenstich-zum-projektstart-neugestaltung-der-rheinallee-in-boppard-beginnt/a6409855.jpg?cid=12as.9b74&resize=c42cc4%3a1024x768c",
+  "photo_ai": {
+   "topic": "road",
+   "picks": [
+    "road-3",
+    "road-4"
+   ]
+  }
+ },
+ {
+  "id": "492e127b08570279",
+  "source": "stadt",
+  "source_name": "Stadt Boppard",
+  "category": "stadt",
+  "title": "Spatenstich zum Projektstart: Ausbau der Schützenstraße in Boppard beginnt",
+  "lead": "Umfassende Erneuerung von Straße, Kanalisation und Wasserversorgung.",
+  "url": "https://www.boppard.de/aktuelles/spatenstich-zum-projektstart-ausbau-der-schuetzenstrasse-in-boppard-beginnt/",
+  "published": "2026-09-24",
+  "fetched_at": "2026-12-31T12:16:02+00:00",
+  "event_date": "",
+  "image": "https://www.boppard.de/aktuelles/spatenstich-zum-projektstart-ausbau-der-schuetzenstrasse-in-boppard-beginnt/a6409842.jpg?cid=12ap.9b6a&resize=1a6b48%3a1024x768c",
+  "photo_ai": {
+   "topic": "road",
+   "picks": [
+    "road-4",
+    "road-2",
+    "road-3"
+   ]
+  }
+ },
+ {
   "id": "7c3cd774efb346df",
   "source": "vfr-bad-salzig",
   "source_name": "VfR Bad Salzig",

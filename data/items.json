@@ -3237,6 +3237,27 @@
   }
  },
  {
+  "id": "2d0bcdbbecaeb090",
+  "source": "stadt",
+  "source_name": "Stadt Boppard",
+  "category": "stadt",
+  "title": "Tiefbau- und Leitungsarbeiten: Vollsperrung der Schützenstraße in Boppard",
+  "lead": "Aufgrund von Tiefbau- und Leitungsarbeiten wird von Montag, 14. September 2026, bis voraussichtlich Ende April 2028 die Schützenstraße in Boppard voll gesperrt.",
+  "url": "https://www.boppard.de/aktuelles/tiefbau-und-leitungsarbeiten-vollsperrung-der-schuetzenstrasse-in-boppard/",
+  "published": "2026-09-07",
+  "fetched_at": "2027-01-01T12:45:15+00:00",
+  "event_date": "",
+  "image": "https://www.boppard.de/aktuelles/tiefbau-und-leitungsarbeiten-vollsperrung-der-schuetzenstrasse-in-boppard/istock-1171725267-quelle-foottoo-klein.jpg?cid=vj7.9a3m&resize=008f0f%3a1024x768c",
+  "photo_ai": {
+   "topic": "road",
+   "picks": [
+    "road-4",
+    "road-1",
+    "road-3"
+   ]
+  }
+ },
+ {
   "id": "ec90cab010c9b3f0",
   "source": "welterbe",
   "source_name": "Welterbe Oberes Mittelrheintal",
